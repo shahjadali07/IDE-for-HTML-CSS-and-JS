@@ -225,7 +225,7 @@ function setDefaultContent() {
     <section class="card" style="max-width:520px;margin:24px auto;padding:18px;text-align:center">
       <h1>This is Shajju editor</h1>
       <p>This example runs locally in the browser.</p>
-      <button id="btn">Yo, watch this</button>
+      <button id="btn">Watch this</button>
     </section>`,
     -1
   );
@@ -258,7 +258,7 @@ function saveProject() {
     const blob = new Blob([data], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = "vunno-web.json";
+    a.download = "Shajju-web.json";
     a.click();
     log("Saved locally and downloaded JSON file.");
   } catch (e) {
